@@ -3,267 +3,720 @@
     {
       "tag": "admission_process",
       "patterns": [
-        "admission process",
-        "how to apply",
-        "apply for admission",
-        "eligibility criteria",
-        "admission requirements",
-        "requirements for admission",
-        "admission test",
-        "application process",
-        "transfer policy",
-        "orientation program"
+        "What is the complete admission process?",
+        "how to apply for admission to IUIC?",
+        "Can you walk me through the application process?",
+        "What are the admission requirements?",
+        "What's the eligibility criteria for different programs?",
+        "Do I need to take an admission test?",
+        "Tell me about the transfer policy.",
+        "What is the student orientation program?",
+        "I want to apply, what's the first step?",
+        "What documents are needed to apply?",
+        "Is there a deadline for application?",
+        "What is the criteria for admission?",
+        "admission test details",
+        "how does the transfer policy work?"
       ],
       "responses": [
-        "Admissions at Iqra University Islamabad Campus require submission of all required documents to the Office of Admissions. Eligibility varies by program: Bachelor's Programs: 50% marks for Computing, 45% for Non-Computing, 60% for Pharm-D. Master's Programs: 16 years of education with relevant courses. Transfer students must provide verified transcripts, and a transfer fee of Rs. 2000 per credit hour applies unless transferring within IU campuses.",
-        "Application Fee: Rs. 1,500 for Bachelor's and Master's Programs, Rs. 2,000 for PhD. Required documents include mark sheets, equivalence certificate (if applicable), passport-size photos, National ID copy, and father's ID copy.",
-        "Admission Test: Applicants must undergo a computer-based entrance test of 120 MCQs (2 hours) unless exempted by standardized test scores such as NTS-NAT, MCAT, GAT General/Subject. Test components vary by program, including English, Analytical Skills, Mathematics, General Knowledge, Subject Knowledge, or Drawing.",
+        "Admissions at Iqra University Islamabad Campus require submission of all required documents to the Office of Admissions. Eligibility varies by program: Bachelor's Programs: 50% marks for Computing, 45% for Non-Computing, 60% for Pharm-D. Master's Programs: 16 years of education with relevant courses.",
+        "Application Fee: Rs. 1,500 for Bachelor's and Master's Programs, Rs. 2,000 for PhD. Required documents include mark sheets, equivalence certificate (if applicable), passport-size photos, National ID copy, and father's ID copy. Please submit these to the Office of Admissions.",
+        "Admission Test: Applicants must undergo a computer-based entrance test of 120 MCQs (2 hours) unless exempted by standardized test scores (NTS-NAT, MCAT, GAT General/Subject). Test components vary by program.",
         "Interviews are conducted for departments like Business Administration, Social Sciences, Fashion & Textile, Media Studies, Computing & Technology (graduate programs), and Pharmacy.",
-        "Student Orientation Program is mandatory for all new students, covering academic policies, administrative procedures, campus facilities, student responsibilities, and code of conduct."
+        "Student Orientation Program is mandatory for all new students, covering academic policies, procedures, campus facilities, and code of conduct."
+      ],
+      "quick_replies": [
+        {
+          "title": "Program Eligibility",
+          "payload": "What are the minimum eligibility requirements?"
+        },
+        {
+          "title": "Application Fees",
+          "payload": "What is the detailed fee structure?"
+        },
+        {
+          "title": "Apply Online",
+          "payload": "I want to apply now."
+        }
       ]
     },
     {
       "tag": "admission_criteria",
-      "patterns": ["criteria","eligibility","requirements"],
+      "patterns": [
+        "What is the minimum criteria to get admission?",
+        "What are the minimum eligibility requirements?",
+        "What marks do I need for Bachelor's programs?",
+        "What is the requirement for Pharm-D admission?",
+        "Minimum marks needed for admission",
+        "How much percentage is required for computing degrees?",
+        "What are the prerequisites for masters programs?"
+      ],
       "responses": [
-        "Admission criteria for Iqra University Islamabad Campus: For Bachelor's Computing programs, minimum 50% marks in HSSC.",
-        "Eligibility criteria: For non-computing BS programs, 45% marks; for Pharm-D, 60%."
+        "The minimum eligibility criteria vary by program: For Bachelor's Computing programs, you need a minimum of 50% marks in HSSC (or equivalent).",
+        "For non-computing BS programs, the requirement is 45% marks in HSSC. For Pharm-D, the requirement is 60%. Master's programs generally require 16 years of education with relevant courses.",
+        "Please specify the program you are interested in for exact requirements!"
+      ],
+      "quick_replies": [
+        {
+          "title": "View All Departments",
+          "payload": "list of all departments"
+        },
+        {
+          "title": "Full Admission Process",
+          "payload": "What is the complete admission process?"
+        }
       ]
     },
     {
-      "tag": "departments",
-      "patterns": ["which programs are offered","popular departments","courses department","iqra isl campus programs"],
+      "tag": "departments_and_programs",
+      "patterns": [
+        "Which programs are offered at IU Islamabad?",
+        "What departments does Iqra University Islamabad have?",
+        "Can I get a list of all courses departments?",
+        "What are the popular degrees at IUIC?",
+        "What subjects can I study here?",
+        "What courses are offered?",
+        "list of all departments",
+        "tell me about the programs in Islamabad campus"
+      ],
       "responses": [
-        "Iqra University Islamabad Campus offers programs in Business Administration, Computing (BS CS, SE, AI), Psychology, International Relations, English, Fashion & Design, and Pharmacy.",
-        "Departments at IU Islamabad: Computing & Technology, Business Administration, Fashion & Design, Media Studies, Pharmacy, Social Sciences."
+        "Iqra University Islamabad Campus offers programs through the following Departments: Business Administration, Computing & Technology (BS CS, SE, AI), Pharmacy, Fashion & Design, Media Studies, and Social Sciences (Psychology, International Relations, English).",
+        "Our Departments and Programs include: Department of Business Administration, Department of Computing and Technology, Department of Pharmacy, Department of Fashion and Design, Department of Media Studies, and Department of Social Sciences."
+      ],
+      "quick_replies": [
+        {
+          "title": "Check Faculty Info",
+          "payload": "Tell me about the faculty members."
+        },
+        {
+          "title": "Ask about Fees",
+          "payload": "What is the fee per credit hour?"
+        },
+        {
+          "title": "Get Prospectus",
+          "payload": "Can I get the university prospectus?"
+        }
       ]
     },
     {
       "tag": "prospectus",
-      "patterns": ["prospectus","iqra university prospectus","university brochure"],
-      "responses": ["You can check the Iqra University Islamabad Campus prospectus for detailed program information here: Prospectus PDF."]
-    },
-    {
-      "tag": "fees",
-      "patterns": ["fee per credit hour","tuition fee","how much is the fee","cost per credit hour"],
-      "responses": ["Department of Business Administration fees: PKR 6,200 per credit hour."]
-    },
-    {
-      "tag": "goodbye",
-      "patterns": ["bye","exit","thank you","thanks"],
-      "responses": ["Goodbye! If you want to ask about admission or courses, feel free to ask 😊"]
-    },
-    {
-      "tag": "greeting",
-      "patterns": ["hi","hello","assalamualaikum","hey"],
-      "responses": ["Hello! Welcome to Iqra University Islamabad H9 Campus chatbot. How can I assist you today?"]
-    },
-    {
-      "tag": "welcome",
-      "patterns": ["welcome","about university","iqra university info"],
-      "responses": ["Welcome to IQRA University Islamabad H9 Campus! Since 1998, we have been dedicated to providing quality education that shapes the future of our students. — Read More"]
-    },
-    {
-      "tag": "vision",
-      "patterns": ["vision","iqra vision","university vision"],
-      "responses": ["Vision of Iqra University: To transform the lives of youth through world-class education at an affordable price."]
-    },
-    {
-      "tag": "mission",
-      "patterns": ["mission","iqra mission","university mission"],
-      "responses": ["Mission of Iqra University: To be a world-class institution of higher education and research, promoting technical skills, critical thinking, and public duty, to help develop a prosperous and progressive society."]
-    },
-    {
-      "tag": "departments",
-      "patterns": ["departments","programs","courses offered","iqra programs"],
+      "patterns": [
+        "Can I get the university prospectus?",
+        "Where is the Iqra University brochure?",
+        "Please share the link to the prospectus.",
+        "I need detailed program information (prospectus)",
+        "university brochure"
+      ],
       "responses": [
-        "Our Departments and Programs include:\n- Department of Business Administration\n- Department of Computing and Technology\n- Department of Pharmacy\n- Department of Fashion and Design\n- Department of Media Studies\n- Department of Social Sciences"
+        "You can check the Iqra University Islamabad Campus prospectus for detailed program information here: https://iuisl.iqra.edu.pk/wp-content/uploads/Prospectus-2024-25.pdf",
+        "The prospectus, containing all program details and policies, is available on the university website."
+      ],
+      "quick_replies": [
+        {
+          "title": "Ask about Admissions",
+          "payload": "how to apply for admission to IUIC?"
+        },
+        {
+          "title": "Ask about Courses",
+          "payload": "list of all departments"
+        }
       ]
     },
     {
-      "tag": "alumni",
-      "patterns": ["alumni","famous alumni","star alumni"],
-      "responses": ["Our esteemed alumni have gone on to achieve great heights in their careers, making us proud. Join the growing community of successful IQRA graduates."]
-    },
-    {
-      "tag": "campus_life",
-      "patterns": ["campus life","life at university","activities"],
-      "responses": ["Experience a dynamic campus life that fosters personal growth and creates lasting memories. Engage in extracurricular activities, clubs, and events."]
-    },
-    {
-      "tag": "apply_now",
-      "patterns": ["apply","admission now","join university"],
-      "responses": ["BECOME A PART OF ONE OF THE TOP RANKED UNIVERSITIES IN PAKISTAN. Apply for admission now!"]
-    },
-    {
-      "tag": "contact",
-      "patterns": ["location","campus location","contact","call us"],
-      "responses": ["Campus Location: Plot No 5, Khayaban-e-Johar, H-9 Islamabad, Pakistan\nCall us at: 051-111-264-264"]
-    },
-    {
-      "tag": "library",
-      "patterns": ["library","iqra library","library resources","library facilities","digital library","HEC library","ebooks","journals","research resources"],
-      "responses": [
-        "The Iqra University Library at Islamabad Campus offers over 16,299 printed books and 24,000+ e-books, 100+ peer-reviewed journals, 4 specialized Pharmacy journals, 12 magazines, 8 daily newspapers, 33 research computers, and seating for 280 users. Open from 8:00 AM to 9:00 PM.",
-        "The library supports research through Document Delivery Services (DDS) for faculty and students. You can also access the HEC National Digital Library of Pakistan online.",
-        "Library documents like Registration Forms (Student/Faculty), Rules & Regulations, and Guides are available for download.",
-        "Digital Library Resources include: HEC Digital Library, Open Access Journals, eBooks, Business Administration Journals."
-      ]
-    },
-    {
-      "tag": "fee_structure",
-      "patterns": ["fee structure","tuition fee","program fees","admission fees","semester fees","cost per semester","how much is the fee","fee details","fee information"],
+      "tag": "fees_structure",
+      "patterns": [
+        "What is the fee per credit hour?",
+        "How much is the tuition fee?",
+        "What is the detailed fee structure?",
+        "How much is the total cost per semester?",
+        "What is the general fee structure?",
+        "Cost per credit hour",
+        "fee information",
+        "Tell me about the fee refund policy.",
+        "installment plan details",
+        "What are the admission fees and registration fees?",
+        "fee details for BS CS",
+        "What is the fee for business administration?",
+        "installment plan details"
+      ],
       "responses": [
         "At IQRA University Islamabad Campus, the fee structure varies by department and program. Admission Fee: PKR 15,000 (one-time), Registration Fee: PKR 9,000 per semester, Student ID Card: PKR 1,500 per year. Tuition fee depends on the program (e.g., BS CS: PKR 144,272 for 1st semester, BBA-H: PKR 117,600, Pharm-D: PKR 248,600). Total first semester fee includes all above charges.",
         "Fee refund policy: 100% tuition refunded if requested within the first week, 50% within the second week, and no refund after the second week of semester. Additional fees may apply for PhD comprehensive exam or thesis, and external credit transfer (Rs. 2000 per credit).",
         "For detailed information on fees, deadlines, installment plans, or financial assistance, contact the Finance Office: Email: manager.finance@iqraisb.edu.pk, Phone: 051-111-264-264 ext. 123 / 242."
+      ],
+      "quick_replies": [
+        {
+          "title": "Detailed Fee Structure",
+          "payload": "What is the detailed fee structure?"
+        },
+        {
+          "title": "Contact Finance Office",
+          "payload": "How can I contact the university?"
+        }
       ]
     },
     {
       "tag": "scholarship_policy",
-      "patterns": ["scholarships at iqra university","financial aid","merit scholarship","talent based scholarship","alumni scholarship","loyalty scholarship","faculty staff scholarship","need based scholarship","financial assistance","differently abled scholarship","how to apply for scholarship","iqra scholarship policy"],
+      "patterns": [
+        "Does Iqra University offer scholarships?",
+        "What financial aid options are available?",
+        "How to apply for a scholarship?",
+        "Tell me about the merit-based scholarship.",
+        "Do you have a need-based scholarship?",
+        "Are there loyalty or alumni scholarships?",
+        "What are the conditions for a talent-based scholarship?",
+        "Differently abled scholarship details",
+        "financial aid",
+        "merit scholarship",
+        "talent based scholarship",
+        "alumni scholarship",
+        "loyalty scholarship",
+        "faculty staff scholarship",
+        "need based scholarship",
+        "financial assistance",
+        "differently abled scholarship",
+        "how to apply for scholarship",
+        "iqra scholarship policy",
+        "What is the IQRA scholarship policy?"
+      ],
       "responses": [
-        "Iqra University offers scholarships and financial assistance programs ranging from 10% to 100% of tuition fees: merit-based, talent-based, alumni, loyalty, faculty & staff, need-based, and for differently-abled students.",
-        "Merit-Based Scholarship: Undergraduate up to 35% for 1st semester, graduates up to 50%. Subsequent semesters depend on CGPA ≥ 3.5.",
-        "Talent-Based Scholarship: For achievements in recognized competitions, 50%-100%. CGPA ≥ 2.5, 80% attendance, no disciplinary issues required.",
-        "Alumni Scholarship: 15%-30% tuition discount for IQRA alumni depending on CGPA and academic performance.",
-        "Loyalty Scholarship: Siblings up to 15%, spouses/children 20% on tuition fees. CGPA & attendance requirements apply.",
-        "Faculty & Staff Scholarship: 10%-80% discount based on length of service. CGPA, attendance, volunteer participation required.",
-        "Need-Based Scholarship: Up to 100% tuition support for financially deserving students. Proof of financial status required.",
-        "Financial Assistance & Differently Abled Students: Interest-free support (Qarz-e-Hasana) based on financial need. Exceptional students may receive higher support."
+        "Iqra University offers scholarships and financial assistance programs ranging from 10% to 100% of tuition fees, including merit-based, talent-based, alumni, loyalty, faculty & staff, need-based, and differently-abled scholarships.",
+
+    "Merit-Based Scholarship: Undergraduate students may receive up to 35% for the first semester, while graduate students may receive up to 50%. Continuation depends on maintaining a CGPA ≥ 3.5.",
+
+    "Talent-Based Scholarship: Awarded for achievements in recognized competitions. Students may receive between 50% and 100% tuition coverage. Requirements include CGPA ≥ 2.5, 80% attendance, and no disciplinary issues.",
+
+    "Alumni Scholarship: IQRA University alumni can receive a 15%–30% tuition fee discount based on their past CGPA and academic profile.",
+
+    "Loyalty Scholarship: Siblings may receive up to 15% while spouses or children may receive up to 20% tuition discounts. Conditions apply, including CGPA and attendance requirements.",
+
+    "Faculty & Staff Scholarship: Faculty and staff members may receive 10%–80% scholarship depending on the length of service. CGPA, attendance, and volunteer participation are considered.",
+
+    "Need-Based Scholarship: Up to 100% tuition fee support is available for financially deserving students upon submission of valid proof of financial hardship.",
+
+    "Financial Assistance & Differently-Abled Scholarships: Interest-free financial support (Qarz-e-Hasana) and special scholarships are available. Exceptional differently-abled students may receive higher support based on evaluation."
+      ],
+      "quick_replies": [
+        {
+          "title": "Merit-Based Scholarship",
+          "payload": "Tell me about the merit-based scholarship."
+        },
+        {
+          "title": "Talent-Based Scholarship",
+          "payload": "Explain the talent-based scholarship."
+        },
+        {
+          "title": "Alumni Scholarship",
+          "payload": "What is the alumni scholarship?"
+        },
+        {
+          "title": "Loyalty Scholarship",
+          "payload": "Tell me about the loyalty (siblings/spouse) scholarship."
+        },
+        {
+          "title": "Need-Based Scholarship",
+          "payload": "How does the need-based scholarship work?"
+        },
+        {
+          "title": "Faculty & Staff Scholarship",
+          "payload": "Explain the faculty and staff scholarship."
+        },
+        {
+          "title": "Differently-Abled Scholarship",
+          "payload": "What support is available for differently-abled students?"
+        },
+        {
+          "title": "How to Apply",
+          "payload": "How do I apply for a scholarship?"
+        },
+        {
+          "title": "Admission Criteria",
+          "payload": "What are the minimum eligibility requirements?"
+        },
+        {
+          "title": "Detailed Fees",
+          "payload": "What is the detailed fee structure?"
+        }
       ]
     },
     {
-      "tag": "faculty",
-      "patterns": ["faculty members","CS department professors","lecturers at iqra university","email of Prof. Dr. Nadeem Ahmad","who is the head of CS department","list of CS faculty","faculty details"],
-      "responses": [
-        "Prof. Dr. Nadeem Ahmad - Associate Dean / Professor\nQualifications: Dual PhD (Computer Science) - Politecnico di Torino, Italy and University of Potsdam, Germany; MSc (Computer Science) - Punjab University College of IT, Lahore, Pakistan\nEmail: nadeem.ahmad@iqraisb.edu.pk",
-        "Dr Adnan Sohail - Head of Department / Professor\nQualifications: PhD (Electrical Engineering & IT) - Vienna University of Technology; MSc (Computer Science) - Bahria University, Islamabad\nEmail: adnan.sohail@iqraisb.edu.pk",
-        "Dr Syed Irfan Sohail - Associate Professor\nQualifications: PhD (Frequency Selective Surfaces) - Macquarie University, Sydney; MS (Communication) - Ghulam Ishaq Khan Institute, Swabi\nEmail: irfan.sohail@iqraisb.edu.pk",
-        "Dr Mubasher - Assistant Professor\nQualifications: PhD (Physics) - International Islamic University, Islamabad; MS (Physics) - IIU Islamabad\nEmail: mubasher.rajpoot@iqraisb.edu.pk",
-        "Dr Ghawar Said - Assistant Professor\nQualifications: PhD (Computer Science) - IIU Islamabad; MS (Computer Science) - IIU Islamabad\nEmail: ghawar.said@iqraisb.edu.pk"
-      ]
+    "tag": "faculty_info",
+    "patterns": [
+      "Tell me about the faculty members.",
+      "Who is the head of the CS department?",
+      "faculty members of computing department",
+      "List of all faculties"
+    ],
+    "responses": [
+      "Which department's faculty would you like to check?"
+    ],
+    "quick_replies": [
+      {
+        "title": "Computing & Technology",
+        "payload": "computing"
+      },
+      {
+        "title": "Software Engineering & AI",
+        "payload": "software engineering"
+      },
+      {
+        "title": "Business Administration",
+        "payload": "business administration"
+      },
+      {
+        "title": "Social Sciences",
+        "payload": "social sciences"
+      },
+      {
+        "title": "Media Studies",
+        "payload": "media studies"
+      }
+      
+    ]
+  },
+  {
+    "tag": "computing",
+    "patterns": ["computing", "computing faculty"],
+    "responses": ["Follow the link to view Computing & Technology Faculty: https://iuisl.iqra.edu.pk/faculty-of-computing-technology/"
+      
+    ],
+    "quick_replies": [
+    {
+      "title": "Back to Departments",
+      "payload": "faculty_information"
     },
-    
-  {
-    "tag": "faculty_nadeem_ahmad",
-    "patterns": ["nadeem", "prof dr nadeem", "professor nadeem", "associate dean", "prof dr nadeem ahmad"],
-    "responses": [
-      "Prof. Dr. Nadeem Ahmad - Associate Dean / Professor\nQualifications: Dual PhD (Computer Science) - Politecnico di Torino, Italy and University of Potsdam, Germany; MSc (Computer Science) - Punjab University College of IT, Lahore, Pakistan\nEmail: nadeem.ahmad@iqraisb.edu.pk"
-    ]
+    {
+      "title": "View SE Faculty",
+      "payload": "faculty_of_software_engineering"
+    }
+  ]
   },
   {
-    "tag": "faculty_adnan_sohail",
-    "patterns": ["adnan", "adnan sohail", "head of CS department", "professor adnan", "dr adnan sohail"],
-    "responses": [
-      "Dr Adnan Sohail - Head of Department / Professor\nQualifications: PhD (Electrical Engineering & IT) - Vienna University of Technology; MSc (Computer Science) - Bahria University, Islamabad\nEmail: adnan.sohail@iqraisb.edu.pk"
-    ]
-  },
-  {
-    "tag": "faculty_irfan_sohail",
-    "patterns": ["irfan", "syed irfan", "dr irfan sohail", "associate professor CS", "professor irfan"],
-    "responses": [
-      "Dr Syed Irfan Sohail - Associate Professor\nQualifications: PhD (Frequency Selective Surfaces) - Macquarie University, Sydney; MS (Communication) - Ghulam Ishaq Khan Institute, Swabi\nEmail: irfan.sohail@iqraisb.edu.pk"
-    ]
-  },
-  {
-    "tag": "faculty_mubasher",
-    "patterns": ["mubasher", "dr mubasher", "assistant professor mubasher", "physics professor"],
-    "responses": [
-      "Dr Mubasher - Assistant Professor\nQualifications: PhD (Physics) - International Islamic University, Islamabad; MS (Physics) - IIU Islamabad\nEmail: mubasher.rajpoot@iqraisb.edu.pk"
-    ]
-  },
-  {
-    "tag": "faculty_ghawar_said",
-    "patterns": ["ghawar", "dr ghawar said", "assistant professor ghawar", "cs professor ghawar"],
-    "responses": [
-      "Dr Ghawar Said - Assistant Professor\nQualifications: PhD (Computer Science) - IIU Islamabad; MS (Computer Science) - IIU Islamabad\nEmail: ghawar.said@iqraisb.edu.pk"
-    ]
-  },
-  {
-  "tag": "sports_facilities",
-  "patterns": [
-    "sports at iqra university",
-    "sports facilities in islamabad",
-    "sports arena",
-    "how to book sports facilities",
-    "sports rules and guidelines"
-  ],
-  "responses": [
-    "Welcome to Iqra University Sports Arena! Unlock your potential at the heart of athletic excellence! Our sports complex includes Basketball, Futsal, Volleyball, Badminton, and Rugby. Beginner or pro, enjoy an active university life.\n\nGuidelines:\n- Booking: Reserve via online portal or Sports Arena reception.\n- Footwear: Proper sports shoes required.\n- Equipment Care: Handle equipment with respect and report damages.\n- Sportswear: Proper attire is required for all games.\n- Maintenance: Occasional pauses for upkeep; updates will be provided."
+  "tag": "software engineering",
+  "patterns": ["software engineering", "faculty of ai", "se department faculty", "software engineering teachers"],
+  "responses": ["Follow the link to view Software Engineering Faculty: https://iuisl.iqra.edu.pk/faculty-of-software-engineering-artificial-intelliegence/"
+      ],
+  "quick_replies": [
+    {
+      "title": "Back to Departments",
+      "payload": "faculty_info"
+    },
+    {
+      "title": "View CS Faculty",
+      "payload": "computing "
+    }
   ]
 },
 {
-  "tag": "basketball",
-  "patterns": ["basketball court", "basketball facility", "basketball at iqra"],
-  "responses": ["Basketball at IU: Professional-grade court for friendly matches or competitions. Proper sports shoes and attire required."]
-},
-{
-  "tag": "futsal",
-  "patterns": ["futsal court", "futsal facility", "indoor soccer"],
-  "responses": ["Futsal at IU: Modern indoor soccer court for skill and speed. Booking required; proper shoes and attire needed."]
-},
-{
-  "tag": "volleyball",
-  "patterns": ["volleyball court", "volleyball facility"],
-  "responses": ["Volleyball at IU: Premium court ideal for fun games and competitions. Booking required; wear proper sports attire and shoes."]
-},
-{
-  "tag": "badminton",
-  "patterns": ["badminton court", "badminton facility"],
-  "responses": ["Badminton at IU: International standard court with high-quality equipment. Proper shoes and attire required for all games."]
-},
-{
-  "tag": "rugby",
-  "patterns": ["rugby field", "rugby facility"],
-  "responses": ["Rugby at IU: Robust field designed for thrilling practices and matches. Proper sportswear and footwear required. Booking via Sports Arena."]
-},
+  "tag": "social sciences",
+  "patterns": [
+    "social sciences faculty",
+    "faculty of social sciences",
+    "IR faculty",
+    "psychology faculty",
+    "english faculty",
+    "development studies faculty",
+    "social sciences teachers"
+  ],
+  "responses": ["Follow the link to view Social Science Faculty:https://iuisl.iqra.edu.pk/faculty-of-social-sciences/"
+],
+  "quick_replies": [
     {
-      "tag": "medical_facility",
-      "patterns": ["medical facilities","health center","medical center","campus doctor","health services at iqra university","first aid","emergency services","student health care","faculty health support"],
-      "responses": [
-        "Medical Facility at Iqra University Islamabad: Our on-campus medical center ensures the health and well-being of students, faculty, and staff. Services include first aid, routine check-ups, and emergency care. Qualified medical staff available during university hours."
-      ]
+      "title": "Back to Departments",
+      "payload": "faculty_information"
     },
     {
+      "title": "View Business Faculty",
+      "payload": "faculty_business_administration"
+    },
+    {
+      "title": "View SE & AI Faculty",
+      "payload": "faculty_se_ai"
+    }
+  ]
+},
+
+{
+  "tag": "faculty_of_media_studies",
+  "patterns": [
+    "media studies faculty",
+    "faculty of media studies",
+    "media department teachers",
+    "media studies teachers list",
+    "mass communication faculty",
+    "communication studies faculty"
+  ],
+  "responses": [
+"Follow the link to view Media Studies Faculty:https://iuisl.iqra.edu.pk/department-of-media-studies/faculty-of-media-studies/"
+  ],
+  "quick_replies": [
+    {
+      "title": "Back to Faculties",
+      "payload": "Show me all faculties."
+    },
+    {
+      "title": "Computer Science Faculty",
+      "payload": "Show CS faculty."
+    }
+    
+  ]
+},
+{
       "tag": "campus_overview",
-      "patterns": ["about iqra university islamabad","iqra university overview","campus information","academic programs","faculty at iqra university","facilities at iu islamabad","student life at iu","admissions info","why choose iqra university"],
+      "patterns": [
+        "Tell me about Iqra University Islamabad H9 Campus.",
+        "What are the main facilities at IU Islamabad?",
+        "Why should I choose Iqra University?",
+        "What is the student life like at IUIC?",
+        "Give me an overview of the university.",
+        "What makes this university unique?"
+      ],
       "responses": [
-        "At Iqra University Islamabad, we empower students with knowledge, skills, and values to excel in their fields and positively impact society. Our campus offers experienced faculty, state-of-the-art facilities, industry collaborations, diverse programs, student support services, and engaging campus life."
+        "At Iqra University Islamabad, we empower students with knowledge, skills, and values. We offer experienced faculty, state-of-the-art facilities, industry collaborations, diverse programs, strong student support services, and engaging campus life.",
+        "IQRA University Islamabad H9 Campus, operating since 1998, is dedicated to providing quality education that shapes the future. We are proud of our high-quality academic programs and supportive environment."
+      ],
+      "quick_replies": [
+        {
+          "title": "Contact University",
+          "payload": "How can I contact the university?"
+        },
+        {
+          "title": "Admission Info",
+          "payload": "how to apply for admission to IUIC?"
+        }
       ]
     },
     {
       "tag": "attendance_policy",
-      "patterns": ["attendance policy","class attendance rules","what is the attendance requirement","absences policy","how many classes can i miss","late joining rules","attendance consequences"],
+      "patterns": [
+        "What is the attendance policy?",
+        "What are the class attendance rules?",
+        "What percentage of attendance is mandatory?",
+        "How many classes can I miss?",
+        "What happens if I exceed 20% absences?",
+        "rules for class attendance"
+      ],
       "responses": [
-        "Attendance in all prescribed and elective lectures and seminars is mandatory. Maximum 20% absences per subject allowed. Exceeding 20% results in an 'F' grade and students cannot appear in the exam. Late joining students marked absent for previous classes; active participation and timely assignment submission required."
+        "Attendance in all prescribed lectures and seminars is mandatory. A maximum of **20% absences** per subject is allowed.",
+        "Warning: Exceeding 20% absences will result in an 'F' grade, and you will not be permitted to appear in the final exam for that subject."
+      ],
+      "quick_replies": [
+        {
+          "title": "Examination Rules",
+          "payload": "What are the examination rules?"
+        }
       ]
     },
     {
       "tag": "examination_guidelines",
-      "patterns": ["examination guidelines","exam rules","exam instructions","midterm rules","final exam rules","exam dos and don'ts","IU exam policies"],
+      "patterns": [
+        "What are the examination rules?",
+        "Can I bring my phone to the exam?",
+        "How long are the midterm and final exams?",
+        "What are the dos and don'ts for exams?",
+        "guidelines for final exam",
+        "exam instructions"
+      ],
       "responses": [
-        "Exams at Iqra University Islamabad follow strict guidelines. Midterm: 90 min, Final: 120 min. Download admit cards from IUIC website. No phones or electronic devices allowed. Write answers on both sides of pages. Rough work struck out in answer script. Attendance must be marked, answer books signed. No leaving before half-time. Washroom breaks not allowed after start. No communication or unauthorized material. Arrive 15 min early. Personal belongings kept in designated areas. Calculators allowed if hand-held, noiseless, and no alphabetical storage. E-cigarettes and tobacco prohibited."
-      ]
-    },
-    {
-      "tag": "internship_guidelines",
-      "patterns": ["internship tips","how to ace internship","internship advice","internship importance","internship letter","career internships","getting an internship"],
-      "responses": [
-        "Kickstart Your Career with Internships! Understand your role, get feedback, adapt to company culture, communicate effectively, stay professional, build connections, request recommendation letters, and maintain your network. Internships give hands-on experience, industry exposure, networking, resume boost, soft skills development, and insider feedback. Grab your Internship Letter from IU portal."
+        "Midterm exams are 90 minutes, and Final exams are 120 minutes. You must download your admit card from the IUIC website.",
+        "Strict rules apply: No phones or electronic devices are allowed. No communication or unauthorized material is permitted. Arrive 15 minutes early and no leaving before half-time. Only hand-held, noiseless calculators are allowed."
+      ],
+      "quick_replies": [
+        {
+          "title": "Attendance Policy",
+          "payload": "What is the attendance policy?"
+        }
       ]
     },
     {
       "tag": "career_counseling",
-      "patterns": ["career counseling","career guidance","resume help","interview preparation","career advice","career plan","career session"],
+      "patterns": [
+        "Can I get career counseling?",
+        "Do you offer resume help?",
+        "I need help with interview preparation.",
+        "How do I book a career session?",
+        "career guidance services",
+        "Who can help me with my career plan?"
+      ],
       "responses": [
-        "Personalized Career Counseling at IUIC Career Services: Discover your career interests and strengths, craft a tailored career plan, master job search strategies, get feedback on resume and online profiles, practice interview skills, and boost confidence. Book your one-on-one session today!"
+        "IUIC Career Services offers personalized Career Counseling. You can discover your interests, craft a tailored career plan, get feedback on your resume, and practice interview skills.",
+        "Book your one-on-one session today to boost your confidence and master job search strategies!"
+      ],
+      "quick_replies": [
+        {
+          "title": "Internship Tips",
+          "payload": "Do you have tips for internships?"
+        }
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "exit",
+        "thank you",
+        "thanks",
+        "i'm done",
+        "goodbye",
+        "cheers",
+        "that's all for now"
+      ],
+      "responses": [
+        "Goodbye! If you have any more questions about admission or courses, feel free to ask 😊",
+        "Thank you for chatting with us. Have a great day!",
+        "Take care! Come back anytime."
+      ]
+    
+    },
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "assalamualaikum",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "salaam"
+      ],
+      "responses": [
+        "Hello! Welcome to Iqra University Islamabad H9 Campus chatbot. How can I assist you today?",
+        "Hi there! What information are you looking for regarding IUIC?",
+        "Assalam-o-Alaikum! How may I help you?"
+      ],
+      "quick_replies": [
+        {
+          "title": "Admission Process",
+          "payload": "What is the complete admission process?"
+        },
+        {
+          "title": "Departments & Courses",
+          "payload": "list of all departments"
+        },
+        {
+          "title": "Fee & Scholarships",
+          "payload": "What is the detailed fee structure?"
+        },
+        {
+          "title": "Campus Life & Facilities",
+          "payload": "What are the main facilities at IU Islamabad?"
+        }
+      ]
+    },
+    {
+      "tag": "welcome",
+      "patterns": [
+        "welcome",
+        "about university",
+        "iqra university info",
+        "tell me about the university",
+        "what is IU known for?"
+      ],
+      "responses": [
+        "Welcome to IQRA University Islamabad H9 Campus! Since 1998, we have been dedicated to providing quality education that shapes the future of our students. — Read More",
+        "IQRA University is a leading institution in Pakistan, known for its diverse programs and state-of-the-art facilities."
+      ],
+      "quick_replies": [
+        {
+          "title": "Our Vision",
+          "payload": "What is the vision of Iqra University?"
+        },
+        {
+          "title": "Campus Overview",
+          "payload": "Tell me about Iqra University Islamabad H9 Campus."
+        }
+      ]
+    },
+    {
+      "tag": "vision",
+      "patterns": [
+        "What is the vision of Iqra University?",
+        "iqra vision",
+        "university vision"
+      ],
+      "responses": [
+        "Vision of Iqra University: To transform the lives of youth through world-class education at an affordable price."
+      ],
+      "quick_replies": [
+        {
+          "title": "Our Mission",
+          "payload": "What is the mission of Iqra University?"
+        },
+        {
+          "title": "About IUIC",
+          "payload": "about university"
+        }
+      ]
+    },
+    {
+      "tag": "mission",
+      "patterns": [
+        "What is the mission of Iqra University?",
+        "iqra mission",
+        "university mission"
+      ],
+      "responses": [
+        "Mission of Iqra University: To be a world-class institution of higher education and research, promoting technical skills, critical thinking, and public duty, to help develop a prosperous and progressive society."
+      ],
+      "quick_replies": [
+        {
+          "title": "Our Vision",
+          "payload": "What is the vision of Iqra University?"
+        },
+        {
+          "title": "Campus Overview",
+          "payload": "Tell me about Iqra University Islamabad H9 Campus."
+        }
+      ]
+    },
+    {
+      "tag": "alumni",
+      "patterns": [
+        "Tell me about the alumni.",
+        "Are there any famous alumni?",
+        "who are the star alumni of IQRA?",
+        "alumni network"
+      ],
+      "responses": [
+        "Our esteemed alumni have gone on to achieve great heights in their careers, making us proud. Join the growing community of successful IQRA graduates.",
+        "The IU alumni network is active and connects graduates across various industries, creating excellent networking opportunities."
+      ],
+      "quick_replies": [
+        {
+          "title": "Campus Life",
+          "payload": "What is campus life like?"
+        },
+        {
+          "title": "Faculty Info",
+          "payload": "Tell me about the faculty members."
+        }
+      ]
+    },
+    {
+      "tag": "campus_life",
+      "patterns": [
+        "What is campus life like?",
+        "life at university",
+        "What extracurricular activities are there?",
+        "student clubs and events"
+      ],
+      "responses": [
+        "Experience a dynamic campus life that fosters personal growth and creates lasting memories. Engage in extracurricular activities, clubs, and events.",
+        "We encourage students to participate in clubs and societies to enhance their soft skills and create a well-rounded university experience."
+      ],
+      "quick_replies": [
+        {
+          "title": "Sports Facilities",
+          "payload": "What sports facilities are available at IUIC?"
+        },
+        {
+          "title": "Medical Facility",
+          "payload": "Does the university have a medical facility?"
+        },
+        {
+          "title": "Alumni Network",
+          "payload": "Tell me about the alumni."
+        }
+      ]
+    },
+    {
+      "tag": "apply_now",
+      "patterns": [
+        "I want to apply now.",
+        "How do I join the university?",
+        "admission now",
+        "online application portal"
+      ],
+      "responses": [
+        "BECOME A PART OF ONE OF THE TOP RANKED UNIVERSITIES IN PAKISTAN. Apply for admission now! [Link to Application Portal Placeholder]",
+        "You can start your application online right away. Let me know if you need help with the process."
+      ],
+      "quick_replies": [
+        {
+          "title": "Admission Requirements",
+          "payload": "What are the admission requirements?"
+        },
+        {
+          "title": "Contact Admissions",
+          "payload": "How can I contact the university?"
+        }
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "What is the campus location?",
+        "How can I contact the university?",
+        "Where is Iqra University H9?",
+        "call us",
+        "contact number for IUIC"
+      ],
+      "responses": [
+        "Campus Location: Plot No 5, Khayaban-e-Johar, H-9 Islamabad, Pakistan",
+        "Call us at: 051-111-264-264 for general inquiries."
+      ],
+      "quick_replies": [
+        {
+          "title": "Location on Map",
+          "payload": "university location map"
+        },
+        {
+          "title": "Ask about Fees",
+          "payload": "What is the detailed fee structure?"
+        }
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "Tell me about the library facilities.",
+        "How many books does the library have?",
+        "What are the library timings?",
+        "Do you have a digital library?",
+        "Where can I find research resources/journals?",
+        "HEC library access"
+      ],
+      "responses": [
+        "The Iqra University Library at Islamabad Campus offers over 16,299 printed books and 24,000+ e-books, plus 100+ peer-reviewed journals. It is open from **8:00 AM to 9:00 PM**.",
+        "You can access the HEC National Digital Library of Pakistan online. The library also supports research through Document Delivery Services (DDS)."
+      ],
+      "quick_replies": [
+        {
+          "title": "Medical Facility",
+          "payload": "Does the university have a medical facility?"
+        },
+        {
+          "title": "Campus Overview",
+          "payload": "Tell me about Iqra University Islamabad H9 Campus."
+        }
       ]
     },
     {
       "tag": "fallback",
-      "patterns": [],
-      "responses": ["Sorry, I didn't understand that. Can you rephrase your question?"]
+      "patterns": [
+        "not understood",
+        "i don't know what to say",
+        "what are you saying"
+      ],
+      "responses": [
+        "Sorry, I didn't understand that. Can you please rephrase your question or ask about a specific topic like 'admissions', 'fees', or 'departments'?",
+        "I am not trained for that query yet. Please try asking about our programs, facilities, or policies.",
+        "I'm afraid I cannot help with that. Is there anything else I can assist you with?"
+      ],
+      "quick_replies": [
+        {
+          "title": "Admission Process",
+          "payload": "how to apply for admission to IUIC?"
+        },
+        {
+          "title": "Fee Structure",
+          "payload": "What is the detailed fee structure?"
+        },
+        {
+          "title": "Contact Info",
+          "payload": "How can I contact the university?"
+        }
+      ]
     }
   ]
 }

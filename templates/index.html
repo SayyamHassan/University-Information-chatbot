@@ -9,8 +9,11 @@
 <div class="chat-container">
     <div class="chat-header">University Chatbot</div>
 
-    <div id="chat-box" class="chat-box"></div>
-
+    <div id="chat-box" class="chat-box">
+        </div>
+    
+    <div id="quick-replies-container"></div>
+    
     <div class="input-area">
         <input type="text" id="user-input" placeholder="Type your message..." />
         <button onclick="sendMessage()">Send</button>
@@ -19,40 +22,70 @@
 
 <script>
 const input = document.getElementById("user-input");
+const chatBox = document.getElementById("chat-box");
+const qrContainer = document.getElementById("quick-replies-container"); 
 
-// Trigger sendMessage() on Enter key press
 input.addEventListener("keydown", function(event) {
     if (event.key === "Enter") {
         sendMessage();
     }
 });
 
-function sendMessage() {
-    const message = input.value.trim();
+function sendMessage(messagePayload) {
+    const message = messagePayload || input.value.trim();
+
+    if (!messagePayload) {
+        input.value = "";
+    }
+    
     if (message === "") return;
 
     addMessage(message, "user");
-    input.value = "";
+    
+    qrContainer.innerHTML = ''; 
 
     fetch("/chat", {
         method: "POST",
         headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({ message: message })
+        body: JSON.stringify({ message: message }) 
     })
     .then(res => res.json())
     .then(data => {
         addMessage(data.response, "bot");
-    });
+        
+        
+        if (data.quick_replies && data.quick_replies.length > 0) {
+            displayQuickReplies(data.quick_replies);
+        }
+    })
+    .catch(error => console.error('Error fetching chat response:', error));
 }
 
 function addMessage(text, sender) {
-    const chatBox = document.getElementById("chat-box");
-
     const msgDiv = document.createElement("div");
     msgDiv.classList.add("message", sender);
     msgDiv.innerText = text;
 
     chatBox.appendChild(msgDiv);
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+function displayQuickReplies(replies) {
+    
+    qrContainer.innerHTML = ''; 
+
+    replies.forEach(reply => {
+        const button = document.createElement("button");
+        button.classList.add("quick-reply-button"); 
+        button.innerText = reply.title;
+        
+        button.onclick = function() {
+            sendMessage(reply.payload);
+        };
+        
+        qrContainer.appendChild(button);
+    });
+    
     chatBox.scrollTop = chatBox.scrollHeight;
 }
 </script>
